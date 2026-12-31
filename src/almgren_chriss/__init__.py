@@ -8,6 +8,7 @@ from .engine import (
     twap_schedule,
     vwap_schedule,
 )
+from .lm_studio import ExecutionTCAMemo, generate_execution_tca_memo
 from .report import generate_html_report
 
 __all__ = [
@@ -17,5 +18,7 @@ __all__ = [
     "twap_schedule",
     "vwap_schedule",
     "compare_execution_strategies",
+    "ExecutionTCAMemo",
+    "generate_execution_tca_memo",
     "generate_html_report",
 ]
